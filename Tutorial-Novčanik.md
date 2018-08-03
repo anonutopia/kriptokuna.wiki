@@ -6,7 +6,7 @@ Ukoliko ste prvi puta na ovoj stranici najvjerovatnije želite izraditi novi nov
 
 * Kliknite na gumb **Novi**.
 
-![Kriptokuna Wallet Seed](https://s22.postimg.cc/52o4nskep/Capture.png)
+![Kriptokuna Novčanik - Kreiranje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/izrada.png)
 
 Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu _seed_. 
  
@@ -26,7 +26,7 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
 
-![Kriptokuna Novčanik Sučelje](https://s22.postimg.cc/uvskxqfmp/Capture.png)
+![Kriptokuna Novčanik - Sučelje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
 
 1. **Izbornik** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
 2. **QR Kod** - Ovaj kod možete pokazati korisniku koji Vam želi uplatiti sredstva na račun, jednostavnim skeniranjem se upisuje adresa računa.
@@ -38,7 +38,7 @@ Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi
 ## Vraćanje računa
 Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drugi uređaj), vraćanje računa će Vam biti korisna funkcija. 
 
-![Kriptokuna Novčanik Vraćanje](https://s22.postimg.cc/m5vhwu0pd/Capture.2_PNG.png)
+![Kriptokuna Novčanik - Vraćanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
 
 * Otvorite stranicu https://novcanik.kriptokuna.com i kliknete na gumb **Vrati**. 
 * Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
@@ -53,7 +53,7 @@ Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drug
 ## Slanje s računa
 Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
 
-![Slanje sa Kriptokuna Novčanika](https://s22.postimg.cc/949t7erv5/Capture3.png) 
+![Kriptokuna Novčanik - Slanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
 **Slanje sredstava u tri koraka:**
 1. Izabrati valutu
@@ -66,13 +66,15 @@ Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna sam
 ## Uplate na račun
 Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
 
-![Uplata Sredstava - Kriptokuna Novčanik](https://s22.postimg.cc/789paf2yp/Capture.png)
+![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
 
 **Napomena:** S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda se nalaze linkovi za promjenu adresa.
 
 
 ## Profit
 Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
+
+![Kriptokuna Novčanik - Profit](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
 
 U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
 1. **ANOTE Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
