@@ -10,7 +10,8 @@ Ukoliko ste prvi puta na ovoj stranici najvjerovatnije želite izraditi novi nov
 
 Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu _seed_. 
  
-:warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto i da nitko osim Vas nema pristup njima.** :warning:
+:warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto 
+i da nitko osim Vas nema pristup njima!** :warning:
 
 Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Stoga preporučujemo da ih napišete na papir i spremite u sef, ili isklesate u kamen i zakopajte ili kako Vama već odgovara, samo ih čuvajte kako god znate. Ako je _seed_ izgubljen, nitko više nema pristup tom računu.
 
