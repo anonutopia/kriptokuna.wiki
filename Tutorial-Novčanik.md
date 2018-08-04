@@ -60,7 +60,7 @@ Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna sam
 2. Upisati adresu primatelja i iznos
 3. Kliknuti **Izvrši plaćanje**
 
-**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju ANOTE provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
+**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju Anote provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
 
 
 ## Uplate na račun
@@ -77,7 +77,7 @@ Anota token je dizajniran tako da omogućuje različite načine zarade, bilo ču
 ![Kriptokuna Novčanik - Profit](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/profit.png)
 
 U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
-1. **ANOTE Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
+1. **Anote Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
 2. **Referral Program** - Ovdje možete jednostavno kopirati Vaš referral link.
 3. **Isplate** - Ovdje možete isplatiti profit u Vaš novčanik. 
 
@@ -85,11 +85,13 @@ U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
 
 Samim čuvanjem ("holdanjem") Anote ostvarujete dobit. Kada god netko kupi Anota tokene, mali dio od iznosa kupnje se podjeli sa postojećim korisnicima ("holderima"), razmjerno količini Anota koje čuvaju, u valuti u kojoj je kupnja provedena.
 
+U elementu Holding zarada možete vidjeti koliko ste dosad zaradili samim holdanjem Anote, u trenutno dostupnim kriptovalutama (Waves, Bitcoin, Ether). 
+
 **Referral zarada**
 
 S obzirom da koristimo viralni pristup, preporuka korisnika nam je svakako bitna stavka, koja zaslužuje adekvatnu nagradu. Program preporuke ("referral") omogućuje vam da zarađujete dijeljenjem vašeg referral linka svima koji bi mogli biti zainteresirani za djelovanje Anonutopije, kupovinu i korištenje naših kriptovaluta te ostalih proizvoda. 
 
-Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je kupio Vaš referral, tj. osoba kojoj ste preporučili, i to ne jednokratno, nego zauvijek! Vaša zarada od preporuka prikazuje se u elementu ANOTE Zarada, u valuti u kojoj je kupnja provedena. 
+Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je kupio Vaš referral, tj. osoba kojoj ste preporučili, i to ne jednokratno, nego zauvijek! Vaša zarada od preporuka prikazuje se u elementu Anote Zarada, u valuti u kojoj je kupnja provedena. 
 
 Postupak preporuke je jednostavan:
  - kopirate **referral link** iz elementa i pošaljete ga onima kojima preporučujete, ili podijelite na društvenim mrežama. 
