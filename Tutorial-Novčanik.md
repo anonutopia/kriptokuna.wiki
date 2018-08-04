@@ -11,6 +11,7 @@ Ukoliko ste prvi puta na ovoj stranici najvjerovatnije želite izraditi novi nov
 Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu _seed_. 
  
 :warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto 
+***
 i da nitko osim Vas nema pristup njima!** :warning:
 
 Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Stoga preporučujemo da ih napišete na papir i spremite u sef, ili isklesate u kamen i zakopajte ili kako Vama već odgovara, samo ih čuvajte kako god znate. Ako je _seed_ izgubljen, nitko više nema pristup tom računu.
@@ -100,3 +101,7 @@ Postupak preporuke je jednostavan:
 Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3PDssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
 
 ## Mjenjačnica
+
+***
+
+***
