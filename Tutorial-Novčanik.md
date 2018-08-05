@@ -45,7 +45,7 @@ Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drug
 * Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
 * Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinaka možete kliknuti gumb **Završi**.
 
-**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik**  :tada:
+**Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik!**  :tada:
 
 **Napomena**: Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
 
@@ -97,10 +97,19 @@ Vi kao preporučitelj imate pravo na 20% prihoda od ukupnog zbroja Anota koje je
 Postupak preporuke je jednostavan:
  - kopirate **referral link** iz elementa i pošaljete ga onima kojima preporučujete, ili podijelite na društvenim mrežama. 
 
-Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3PDssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
+Ovaj će link dovesti Vašu publiku na naslovnicu stranice kriptokuna.com. No referral program radi i ako želite nekome preporučiti bilo koju od naših stranica ili sam novčanik. Tada samo na link koji želite podijeliti trebate dopisati: **?r=AdresaVašegNovčanika**, npr.: https://novcanik.kriptokuna.com/?r=3AGssdfsdfsdfkF2G98d38Dagsss (naravno, ne zaboravite staviti adresu _Vašeg_ novčanika! :smile:)
 
 ## Mjenjačnica
+Kriptokuna novčanik sadrži i integriranu mjenjačnicu, u kojoj trenutno možete zamijeniti kriptovalute (Waves, Bitcoin, Ether) za Anotu. U elementu "Cijene Anote" možete vidjeti trenutne cijene Anote u eurima i kriptovalutama. 
 
-***
+Sam proces zamjene valuta vrlo je jednostavan.
 
-***
+![Kriptokuna Novčanik - Mjenjačnica](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/mjenjacnica.png)
+
+U elementu "Zamjena valute" odaberete koju valutu želite promijeniti u koju drugu, upišete iznos (koji ne može biti veći od onoga što imate u novčaniku) i kliknete **Napravi zamjenu**. 
+
+Prilikom upisa iznosa, u Kalkulatoru s desne strane pokazuje Vam se **Iznos Anota** koje dobijete po trenutnoj cijeni. Također, budući da je Anota dizajnirana tako da ima pretprogramiran rast s konačnom predviđenom vrijednošću od **14 EUR** u trenutku njene stabilizacije, Kalkulator Vam daje i podatak predviđanja koliko će iznos koji ste zamijenili vrijediti u budućnosti, kada se Anota stabilizira. 
+
+**Čestitamo, sada ste spremni u potpunosti koristiti Kriptokuna novčanik!** 
+ 
+Za sva dodatna pitanja i nejasnoće obratite nam se na našoj [Telegram Grupi](https://t.me/AnonutopiaHrvatska).
