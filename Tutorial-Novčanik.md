@@ -106,10 +106,12 @@ Sam proces zamjene valuta vrlo je jednostavan.
 
 ![Kriptokuna Novčanik - Mjenjačnica](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/mjenjacnica.png)
 
-U elementu "Zamjena valute" odaberete koju valutu želite promijeniti u koju drugu, upišete iznos (koji ne može biti veći od onoga što imate u novčaniku) i kliknete **Napravi zamjenu**. 
+* U elementu "Zamjena valute" odaberete koju valutu želite promijeniti u koju drugu
+* Upišete iznos (koji ne može biti veći od onoga što imate u novčaniku) 
+* Kliknete **Napravi zamjenu**. 
 
 Prilikom upisa iznosa, u Kalkulatoru s desne strane pokazuje Vam se **Iznos Anota** koje dobijete po trenutnoj cijeni. Također, budući da je Anota dizajnirana tako da ima pretprogramiran rast s konačnom predviđenom vrijednošću od **14 EUR** u trenutku njene stabilizacije, Kalkulator Vam daje i podatak predviđanja koliko će iznos koji ste zamijenili vrijediti u budućnosti, kada se Anota stabilizira. 
 
 **Čestitamo, sada ste spremni u potpunosti koristiti Kriptokuna novčanik!** 
  
-Za sva dodatna pitanja i nejasnoće obratite nam se na našoj [Telegram Grupi](https://t.me/AnonutopiaHrvatska).
+Za sva dodatna pitanja i korisničku podršku obratite nam se na našoj [Telegram Grupi](https://t.me/AnonutopiaHrvatska).
