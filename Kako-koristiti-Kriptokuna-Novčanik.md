@@ -70,15 +70,14 @@ Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša ad
 
 Klikom na "Transakcije" u izborniku otvara se novi tab u browseru na stranicu u [Waves Exploreru](http://wavesexplorer.com/) gdje možete vidjeti povijest svih transakcija na Vašem računu.
 
-**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje takvih tokena, a **nipošto slanje podataka poput seeda ili lozinke**_
-
+**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje takvih tokena, a **nipošto slanje podataka poput seeda ili lozinke**!_
 
 ## Profit
 Anota token je dizajniran tako da omogućuje različite načine zarade, bilo čuvanjem tokena ili preporučivanjem naših stranica i novčanika poznanicima. 
 
 ![Kriptokuna Novčanik - Profit](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/profit.png)
 
-U izborniku "Profit" u Vašem novčaniku vidite sljedeće elemente:
+U elementu "Profit" u Vašem novčaniku vidite sljedeće elemente:
 1. **Anote Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
 2. **Referral Program** - Ovdje možete jednostavno kopirati Vaš referral link.
 3. **Isplate** - Ovdje možete isplatiti profit u Vaš novčanik. 
@@ -111,7 +110,7 @@ Sam proces zamjene valuta vrlo je jednostavan.
 * Upišete iznos (koji ne može biti veći od onoga što imate u novčaniku) 
 * Kliknete **Napravi zamjenu**. 
 
-Prilikom upisa iznosa, u Kalkulatoru s desne strane pokazuje Vam se **Iznos Anota** koje dobijete po trenutnoj cijeni. Također, budući da je Anota dizajnirana tako da ima pretprogramiran rast s konačnom predviđenom vrijednošću od **14 EUR** u trenutku njene stabilizacije, Kalkulator Vam daje i podatak predviđanja koliko će iznos koji ste zamijenili vrijediti u budućnosti, kada se Anota stabilizira. 
+Prilikom upisa iznosa, u Kalkulatoru s desne strane pokazuje Vam se **Iznos Anota** koje dobijete po trenutnoj cijeni. Također, budući da je Anota dizajnirana tako da ima pretprogramiran rast s predviđenom konačnom vrijednošću od **14 EUR** u trenutku njene stabilizacije, Kalkulator Vam daje i podatak predviđanja koliko će iznos koji ste zamijenili vrijediti u budućnosti, kada se Anota stabilizira. 
 
 **Čestitamo, sada ste spremni u potpunosti koristiti Kriptokuna novčanik!** 
  
