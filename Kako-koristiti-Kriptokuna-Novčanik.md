@@ -58,15 +58,19 @@ Slanje sredstava na drugi račun vrlo je jednostavno i za to Vam je potrebna sam
 3. Kliknuti **Izvrši plaćanje**
 4. 
 
-**Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju Anote provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
-
 
 ## Uplate na račun
-Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici se može kopirati adresa Vašeg novčanika koju trebate poslati onome tko Vam želi uplatiti sredstva.
+Ukoliko Vam netko želi uplatiti sredstva na Vaš račun potrebna mu je Vaša adresa, odnosno adresa Vašeg novčanika. Kao što ste vidjeli prije u brzom pregledu sučelja, čim otvorite web novčanik na lijevoj stranici možete kopirati adresu Vašeg novčanika te je poslati onome tko Vam želi uplatiti sredstva ili možete dati skenirati svoj QR kod.
 
 ![Uplata Sredstava - Kriptokuna Novčanik](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/uplata.png)
 
 **Napomena:** Na primarnu adresu novčanika mogu se uplaćivati svi tokeni iz sustava Anonutopije (Anota i kripto-fiati) te Waves tokeni. S obzirom da naši tokeni nisu na istoj platformi kao BTC ili pak ETH Vaš novčanik ima više od jedne adrese, tj. za svaku od tih platformi po jednu adresu. Iznad QR koda nalaze se tabovi za promjenu adresa.
+
+## Transakcije
+
+Klikom na "Transakcije" u izborniku otvara se novi tab u browseru na stranicu u [Waves Exploreru](http://wavesexplorer.com/) gdje možete vidjeti povijest svih transakcija na Vašem računu.
+
+**Napomena:** U popisu Vaših transakcija možete naići i na neobične transakcije koje su uglavnom vezane uz spam tokene te se takvi tokeni ne prikazuju u Stanju računa u novčaniku. _Takvi su tokeni često vezani uz prevare, te radi vlastite sigurnosti izbjegavajte klikanje takvih tokena, a **nipošto slanje podataka poput seeda ili lozinke**_
 
 
 ## Profit
