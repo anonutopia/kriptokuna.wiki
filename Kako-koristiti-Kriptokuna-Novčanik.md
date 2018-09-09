@@ -120,7 +120,7 @@ U izborniku "Postavke" možete mijenjati postavke Vašeg računa, a trenutno su 
 2. **Profil** - Ovdje možete postaviti nadimak za Vaš novčanik te profilnu sliku.
 3. **Adresar** - U adresaru možete spremiti brojeve računa na koje često šaljete Vaša sredstva.  
 
- 
+## 
 
 **Čestitamo, sada ste spremni u potpunosti koristiti Kriptokuna novčanik!** 
  
