@@ -1,19 +1,18 @@
-# Kako koristiti Kriptokuna Novčanik
-Kriptokuna Novčanik je dizajniran kako bi bio vrlo jednostavan za korištenje. Nastojali smo da kompletan proces izrade i upravljanja računom bude brz i jednostavan. Web sučelje za izradu novčanika i upravljanje kriptovalutama nalazi se na ovoj adresi: https://novcanik.kriptokuna.com.
+Kriptokuna Novčanik je dizajniran da bi bio vrlo jednostavan za korištenje, a možete ga pronaći na sljedećoj adresi: https://novcanik.kriptokuna.com.
 
 ## Kreiranje računa
-Ukoliko ste prvi puta na ovoj stranici najvjerovatnije želite izraditi novi novčanik u kojem ćete spremiti sve svoje Anota, Kriptokuna ili pak Kriptodinar tokene. Osim toga, unutar svog Kriptokuna novčanika možete spremiti i još nekoliko ostalih poznatijih kriptovaluta poput Bitcoina, Ethereuma ili Wavesa (a taj će se popis povećavati).
+Ukoliko ste prvi puta na ovoj stranici vjerojatno želite izraditi novi novčanik u kojem ćete spremiti svoje Anota, Kriptokuna ili druge kripto-fiat tokene iz našeg sustava. Osim toga, unutar svog Kriptokuna novčanika možete spremiti i još nekoliko ostalih poznatijih kriptovaluta poput Bitcoina, Ethereuma ili Wavesa (a taj će se popis povećavati).
 
 * Kliknite na gumb **Novi**.
 
 ![Kriptokuna Novčanik - Kreiranje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/izrada.png)
 
-Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi se zovu _seed_. 
+Pojavit će Vam se ovakav ekran. Ove nasumično izabrane riječi zovu se _seed_. 
  
 :warning: **Izrazito je važno da ove riječi pohranite na sigurno mjesto 
 i da nitko osim Vas nema pristup njima!** :warning:
 
-Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Stoga preporučujemo da ih napišete na papir i spremite u sef, ili isklesate u kamen i zakopajte ili kako Vama već odgovara, samo ih čuvajte kako god znate. Ako je _seed_ izgubljen, nitko više nema pristup tom računu.
+Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo upravljanja svim sredstvima unutar Vašeg novčanika. Stoga preporučujemo da ih napišete na papir i spremite u sef, ili isklesate u kamen i zakopate na mjesto koje samo vi znate ili bilo koji drugi način čuvanja _seeda_ kojim ćete osigurati da nitko osim vas ne može pristupiti Vašem novčaniku. No trebate dobro zapamtiti gdje i kako ste spremili _seed_ - ako ga izgubite, nitko više nema pristup tom računu i ne postoji institucija koja Vam ga može vratiti.
 
 * Kada ste sigurno pohranili Vaš seed možete kliknuti na gumb **Nastavi**.
 * Otvara Vam se nova stranica u kojoj morate upisati Vaš _seed_. Ovo je korak u kojem provjeravate jeste li ga kopirali i sigurno pohranili. Nakon upisivanja seeda kliknite gumb **Nastavi**.
@@ -21,45 +20,43 @@ Ove riječi su ključ za ulazak u Vaš novčanik i pomoću njih se dobiva pravo 
 
 **Čestitamo, uspješno ste otvorili Vaš Kriptokuna novčanik!**  :tada:
 
-**Napomena**: Da biste mogli spremiti novčanik u vašem browseru, morate imati omogućene cookieje. Ako želite otvoriti novi novčanik na istom uređaju/browseru, morate obrisati cookije za kriptokuna.com.
+**Napomena**: Da biste mogli spremiti novčanik u vašem browseru, morate imati omogućene "kolačiće"(cookies). Ako želite otvoriti novi novčanik na istom uređaju/browseru, morate obrisati "kolačiće" za kriptokuna.com.
 
-## Brzi pregled sučelja
+## Brzi pregled sučelja novčanika
 
-Na brzinu prođimo osnovne elemente početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
+Prođimo osnovne elemente početnog sučelja s kojim se surećete prvi puta nakon izrade novčanika.
 
 ![Kriptokuna Novčanik - Sučelje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/novcanik.png)
 
-1. **Izbornik** - Ovdje možete posjetiti nekoliko bitnih stranica za upravljanje tokenima unutar novčanika
+1. **Izbornik** - Ovdje možete vidjeti i klikati poveznice na funkcije novčanika
 2. **QR Kod** - Ovaj kod možete pokazati korisniku koji Vam želi uplatiti sredstva na račun, jednostavnim skeniranjem se upisuje adresa računa.
-3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj niz znakova možete poslati svakome tko Vam želi poslati tokene. Za razliku od seeda Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
-4. **Stanje računa** - Ovdje možete vidjeti Vaše trenutno stanje svih tokena koje ovaj novčanik podržava.
+3. **Adresa računa** - Ovo je Vaš broj računa, na njega se uplaćuju sva sredstva. Ovaj niz znakova možete poslati svakome tko Vam želi poslati tokene. Za razliku od _seeda_ Vaš račun ne može biti ugrožen ako se javno objavi ovaj "ključ" odnosno adresa.
+4. **Stanje računa** - Ovdje možete vidjeti trenutno stanje svih Vaših tokena koje posjedujete u novčaniku.
 5. **Obrazac uplate** - Pomoću ovog obrasca možete poslati tokene sa svog računa na drugi, mogućnost koju ćete sigurno često koristiti.
 
-
 ## Vraćanje računa
-Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drugi uređaj), vraćanje računa će Vam biti korisna funkcija. 
+Ukoliko želite svom računu pristupiti sa drugog mjesta (drugi browser ili drugi uređaj), vraćanje računa bit će Vam korisna funkcija. 
 
 ![Kriptokuna Novčanik - Vraćanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/vracanje.png)
 
 * Otvorite stranicu https://novcanik.kriptokuna.com i kliknete na gumb **Vrati**. 
-* Kako bi vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
+* Da biste vratili novčanik, odnosno povezali se na već postojeći novčanik s novim uređajem, trebate upisati _seed_. Zatim kliknuti na gumb **Nastavi**.
 * Sljedeća stranica Vas traži da postavite lozinku kako bi zaštitili novčanik na novom uređaju. Nakon upisanih lozinaka možete kliknuti gumb **Završi**.
 
 **Čestitamo, uspješno ste se spojili na Vaš Kriptokuna novčanik!**  :tada:
 
 **Napomena**: Ovdje upisane lozinke ne moraju biti jednake kao i one koje su upisane prilikom kreiranja novčanika. Moguće je imati različite lozinke za isti novčanik na zasebnim uređajima. Svaki puta kada se vraća račun upisuje se lozinka samo za taj uređaj. 
 
-
-
 ## Slanje s računa
-Slanje sredstava na drugi račun je vrlo jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
+Slanje sredstava na drugi račun vrlo je jednostavno i za to Vam je potrebna samo adresa primatelja. Naravno uz preduvjet da imate sredstava na računu koja možete poslati  :smile:.
 
 ![Kriptokuna Novčanik - Slanje](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/slanje.png) 
 
-**Slanje sredstava u tri koraka:**
+**Slanje sredstava u par koraka:**
 1. Izabrati valutu
 2. Upisati adresu primatelja i iznos
 3. Kliknuti **Izvrši plaćanje**
+4. 
 
 **Napomena:** Za svaku transakciju postoji fee (provizija) koju treba platiti. U slučaju Anote provizija iznosi 0.3 ANO, za ostale kriptovalute je fee drukčiji u nekima čak nije fiksan nego dinamičan. Upravo zbog tog razloga u ovom primjeru mogu poslati maksimalno 4.7 ANO, a ne 5.0 ANO, da bi se s ostatkom pokrila provizija.
 
