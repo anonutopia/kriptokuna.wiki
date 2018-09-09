@@ -77,7 +77,7 @@ Anota token je dizajniran tako da omogućuje različite načine zarade, bilo ču
 
 ![Kriptokuna Novčanik - Profit](https://github.com/anonutopia/kriptokuna/blob/master/docs/novcanik/profit.png)
 
-U elementu "Profit" u Vašem novčaniku vidite sljedeće elemente:
+U sučelju "Profit" u Vašem novčaniku vidite sljedeće elemente:
 1. **Anote Zarada** - Ovdje vam se prikazuje zarada od čuvanja Anota i referrala.
 2. **Referral Program** - Ovdje možete jednostavno kopirati Vaš referral link.
 3. **Isplate** - Ovdje možete isplatiti profit u Vaš novčanik. 
@@ -111,6 +111,16 @@ Sam proces zamjene valuta vrlo je jednostavan.
 * Kliknete **Napravi zamjenu**. 
 
 Prilikom upisa iznosa, u Kalkulatoru s desne strane pokazuje Vam se **Iznos Anota** koje dobijete po trenutnoj cijeni. Također, budući da je Anota dizajnirana tako da ima pretprogramiran rast s predviđenom konačnom vrijednošću od **14 EUR** u trenutku njene stabilizacije, Kalkulator Vam daje i podatak predviđanja koliko će iznos koji ste zamijenili vrijediti u budućnosti, kada se Anota stabilizira. 
+
+## Postavke
+
+U izborniku "Postavke" možete mijenjati postavke Vašeg računa, a trenutno su omogućeni sljedeći elementi:
+
+1. **Backup** - Ovdje možete dohvatiti _seed_ Vašeg novčanika u slučaju da ste izgubili svoj inicijalni backup prilikom stvaranja novčanika.
+2. **Profil** - Ovdje možete postaviti nadimak za Vaš novčanik te profilnu sliku.
+3. **Adresar** - U adresaru možete spremiti brojeve računa na koje često šaljete Vaša sredstva.  
+
+ 
 
 **Čestitamo, sada ste spremni u potpunosti koristiti Kriptokuna novčanik!** 
  
